@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <bitmap android:src="@drawable/ic_notifications_24" android:tint="#000000"/>
+    </item>
+    <item android:top="2dp" android:left="2dp" android:right="2dp" android:bottom="2dp">
+        <bitmap android:src="@drawable/ic_notifications_24" android:tint="#FFFFFF"/>
+    </item>
+</layer-list>
